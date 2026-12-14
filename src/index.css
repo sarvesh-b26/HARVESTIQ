@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --font-display: 'Bricolage Grotesque', 'Noto Sans Kannada', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', 'Noto Sans Kannada', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #fafbf8;
+    color: #0f291e;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes floatLeaf {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translateY(-14px) rotate(8deg);
+    opacity: 0.85;
+  }
+}
+
+@keyframes voiceWave {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-leaf-float {
+  animation: floatLeaf 7s ease-in-out infinite;
+}
+
+.animate-voice-wave {
+  animation: voiceWave 0.85s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-leaf-float,
+  .animate-voice-wave {
+    animation: none;
+  }
+}
+
+/* Clean Leaflet container layering inside app shell */
+.leaflet-container {
+  font-family: var(--font-sans);
+  z-index: 1;
+}

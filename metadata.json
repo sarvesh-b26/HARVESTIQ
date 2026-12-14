@@ -1,0 +1,11 @@
+{
+  "name": "Remix HARVEST IQ",
+  "description": "AI-Powered Agricultural Market Linkage \u0026 Intelligent Selling Recommendation Platform for farmers, buyers, and agricultural markets.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
